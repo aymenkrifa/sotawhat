@@ -97,7 +97,7 @@ def clean_empty_lines(lines):
 
 
 def is_float(token):
-    return re.match("^\d+?\.\d+?$", token) is not None
+    return re.match(r"^\d+?\.\d+?$", token) is not None
 
 
 def is_citation_year(tokens, i):
